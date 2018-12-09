@@ -1,0 +1,3 @@
+Pour installer le plugin NvidiaOCPlugin il vous faut décompresser le fichier zip dans le répertoire plugins\ de MinerHelper, une fois que cela est fait dans le menu "Plugins" de MinerHelper cocher la case "NVidiaOCPlugin.dll" afin de choisir d'activer le plugin, puis relancer MinerHelper.
+
+Une fois MinerHelper relancé un nouveau menu du nom de "Nvidia OC" devrait être apparu, si ce n'est pas le cas c'est qu'un problème est survenue.
