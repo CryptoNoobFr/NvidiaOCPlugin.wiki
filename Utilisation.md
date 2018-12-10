@@ -25,7 +25,7 @@ Un nouveau menu devrait alors apparaître sur MinerHelper:
 
 ![](http://minerhelper.cryptonoob.fr/nvidiaoc/nocp_menu_05.png)
 
-Clickez sur "Nviia OC" pour utiliser le plugin, une nouvelle fenêtre vas alors s'ouvrir:
+Clickez sur "Nvidia OC" pour utiliser le plugin, une nouvelle fenêtre vas alors s'ouvrir:
 
 ![](http://minerhelper.cryptonoob.fr/nvidiaoc/nvidiaocplugin.png)
 
@@ -45,3 +45,6 @@ Par exemple si le GPU est à 4000MHZ et que vous souhaitez le faire monter à 40
 
 <br/><br/>
 NOTE #2: Dans le cas où vous relanceriez MinerHelper pour une raison quelconque il vous suffira juste de clickez sur le menu "Nvidia OC" pour que les paramètres enregistrés soit tous automatiquement appliqués 
+
+<br/><br/>
+NOTE #3: Les valeurs minimums sont -5000MHz et les valeurs maximum +5000MHz (valeurs mini et maxi supporté par l'API de NVIDIA), biens que ces valeurs soit relativement élevées aucun GPU ne les supporterais donc ne tenté surtout pas les minimums et les maximums sous peine de faire brûler votre GPU.
