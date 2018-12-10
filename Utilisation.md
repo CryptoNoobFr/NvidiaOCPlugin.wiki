@@ -1,3 +1,9 @@
+Rappel:
+-------
+
+<span style="color:#FF0000;">Un OverClocking mal fait peut endommagé voir détruire votre carte graphique, si vous nous n'avez aucune connaissance dans l'OverClocking veuillez ne surtout pas utiliser ce plugin !</span>
+
+
 Utilisation du plugin:
 ----------------------
 
