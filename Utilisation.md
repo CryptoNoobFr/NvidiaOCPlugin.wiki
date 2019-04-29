@@ -1,6 +1,3 @@
-**Cette page n'est plus à jour**
----------------------------------
-
 Rappel:
 -------
 
@@ -12,40 +9,34 @@ Utilisation du plugin:
 
 1 - Démarrer MinerHelper
 
-2 - Clicker sur le menu "Plugins":
+2 - Cliquez sur les roue crantées:
 
-![](http://minerhelper.cryptonoob.fr/nvidiaoc/nocp_menu_01.png)
+![](http://minerhelper.cryptonoob.fr/nvidiaoc/oc001.png)
 
-Puis sur "Choisir les plugins actifs":
+Puis cliquez sur l'icone avec le pièce de puzzle:
 
-![](http://minerhelper.cryptonoob.fr/nvidiaoc/nocp_menu_02.png)
+![](http://minerhelper.cryptonoob.fr/nvidiaoc/oc002.png)
 
-La fenêtre de sélection des plugins s'ouvre alors, clickez sur "NVidiaOCPlugin.dll":
+Vous allez donc arrivez sur la page de sélection des plugins, maintenant cliquez sur "NVidiaOCPlugin.dll" pour cocher la case:
 
-![](http://minerhelper.cryptonoob.fr/nvidiaoc/nocp_menu_03.png)
+![](http://minerhelper.cryptonoob.fr/nvidiaoc/oc003.png)
 
-Afin que la case à gauche soit cochée, puis clickez sur le bouton "Enregistrer":
+Une fois que cela est fait cliquez sur le bouton "Enregistrer":
 
-![](http://minerhelper.cryptonoob.fr/nvidiaoc/nocp_menu_04.png)
+![](http://minerhelper.cryptonoob.fr/nvidiaoc/oc004.png)
 
-Une fois que cela est fait relancer MinerHelper.
+Une fois que cela est fait relancer Miner Helper.
 
-Un nouveau menu devrait alors apparaître sur MinerHelper:
+Un nouveau carré vide devrait alors apparaître sur la fenêtre principale de Miner Helper:
 
-![](http://minerhelper.cryptonoob.fr/nvidiaoc/nocp_menu_05.png)
+![](http://minerhelper.cryptonoob.fr/nvidiaoc/oc005.png)
 
-Clickez sur "Nvidia OC" pour utiliser le plugin, une nouvelle fenêtre vas alors s'ouvrir:
+Cliquez sur ce carré pour commencé à utiliser le plugin, une nouvelle fenêtre vas alors s'ouvrir:
 
-![](http://minerhelper.cryptonoob.fr/nvidiaoc/nvidiaocplugin.png)
+![](http://minerhelper.cryptonoob.fr/nvidiaoc/oc006.png)
 
+Ce que vous voyez sur cette fenêtre est la liste de votre/vos carte(s) graphique, ainsi que les paramètres de leurs core clock et memory clock.
 
-1 - C'est la liste des cartes graphiques
-
-2 - C'est la valeur de modification de l'horloge du GPU (valeur en MHz)
-
-3 - C'est la valeur de modification de l'horloge de la mémoire (valeur en MHz)
-
-4 - Le bouton "Valider" enregistrera vos modification et les appliquera aussi tôt.
 
 <br/><br/>
 NOTE #1: Concernant les valeurs d'horloge, elles sont à exprimée en MHz et peuvent être positive (OverClock) ou negative (UnderClock), il s'agit de valeur que vous souhaitez ajouté ou retiré à la valeur actuelle.
@@ -53,7 +44,7 @@ NOTE #1: Concernant les valeurs d'horloge, elles sont à exprimée en MHz et peu
 Par exemple si le GPU est à 4000MHZ et que vous souhaitez le faire monter à 4050MHZ, vous devrez entrer 50 comme valeur.
 
 <br/><br/>
-NOTE #2: Dans le cas où vous relanceriez MinerHelper pour une raison quelconque il vous suffira juste de clickez sur le menu "Nvidia OC" pour que les paramètres enregistrés soit tous automatiquement appliqués 
+NOTE #2: Dans le cas où vous relanceriez Miner Helper pour une raison quelconque il vous suffira juste de cliquez sur le petit carré "Nvidia OC Plugin" pour que les paramètres enregistrés soit tous automatiquement appliqués 
 
 <br/><br/>
-NOTE #3: Les valeurs minimums sont -5000MHz et les valeurs maximum +5000MHz (valeurs mini et maxi supporté par l'API de NVIDIA), biens que ces valeurs soit relativement élevées aucun GPU ne les supporterais donc ne tenté surtout pas les minimums et les maximums sous peine de faire brûler votre GPU.
+NOTE #3: Les valeurs minimums sont -5000MHz et les valeurs maximum +5000MHz (valeurs mini et maxi supporté par l'API de NVIDIA), biens que ces valeurs soient relativement élevées, aucun GPU ne les supporterais donc ne tenté surtout pas les minimums et les maximums sous peine de détruire votre/vos GPU(s).
